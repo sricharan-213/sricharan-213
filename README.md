@@ -22,6 +22,7 @@ IT undergraduate focused on building practical software — from web platforms t
 
 | Project | Stack | Description |
 |---|---|---|
+| **TinyMind Lab** | PyTorch / JavaScript | Tiny character-level Transformer built from scratch — 1.6M params, val loss 1.4865, live interactive lab with prediction, attention and training results. [Live demo](https://sricharan-213.github.io/tinymind-lab-/) · [Repo](https://github.com/sricharan-213/tinymind-lab-) | 
 | **AptiCode** | Web (Full Stack) | LeetCode-style platform for aptitude questions — difficulty levels, score tracking, progress analytics. [Click here](https://apti-code.vercel.app/) |
 | **College Bus Tracker** | Flutter | Real-time bus tracking app for students — live location, routes, ETA |
 | **Attendance Predictor** | Python | Console-based tool to predict future attendance, simulate attend/bunk scenarios, and plan for 75% threshold with smart insights |
